@@ -121,6 +121,12 @@ export interface GroupScenarios {
 
 export interface FrozenGameweekArchive {
   frozenAt: string
+  /**
+   * True when the scores were taken before FPL data-checked the gameweek.
+   * The website ignores provisional entries and keeps reading FPL; only the
+   * scripts use them, and `npm run weekly` replaces them once FPL confirms.
+   */
+  provisional?: boolean
   scores: FplGameweekScore[]
 }
 

@@ -1,0 +1,5447 @@
+{
+  "slug": "2026-27-1",
+  "title": "Tournament 1",
+  "name": "Champions League",
+  "season": "2026/27",
+  "edition": 1,
+  "archivedAt": "2026-11-30T14:14:12.141Z",
+  "qualifyPerGroup": 2,
+  "outcome": {
+    "type": "shared",
+    "championIds": [
+      2,
+      17
+    ],
+    "note": "The finalists agreed to share the title and split the winnings instead of playing the final."
+  },
+  "players": [
+    {
+      "id": 1,
+      "name": "Tom Shinton",
+      "fplId": 563186,
+      "group": "A"
+    },
+    {
+      "id": 2,
+      "name": "Marcus O'Byrne",
+      "fplId": 1188468,
+      "group": "A"
+    },
+    {
+      "id": 3,
+      "name": "Samuel Adejokun",
+      "fplId": 144956,
+      "group": "A"
+    },
+    {
+      "id": 4,
+      "name": "Steve Joslin",
+      "fplId": 1312346,
+      "group": "A"
+    },
+    {
+      "id": 5,
+      "name": "Ryan Kelman",
+      "fplId": 651337,
+      "group": "B"
+    },
+    {
+      "id": 6,
+      "name": "Aaron Leaver",
+      "fplId": 4946618,
+      "group": "B"
+    },
+    {
+      "id": 7,
+      "name": "Seun Solaja",
+      "fplId": 1347929,
+      "group": "B"
+    },
+    {
+      "id": 8,
+      "name": "Sam Hilton-Banks",
+      "fplId": 1126782,
+      "group": "B"
+    },
+    {
+      "id": 9,
+      "name": "Adrian Johnson",
+      "fplId": 1068551,
+      "group": "C"
+    },
+    {
+      "id": 10,
+      "name": "Gbenga Sonuga",
+      "fplId": 328296,
+      "group": "C"
+    },
+    {
+      "id": 11,
+      "name": "Simon Thomas",
+      "fplId": 66841,
+      "group": "C"
+    },
+    {
+      "id": 12,
+      "name": "Matt Syrett",
+      "fplId": 388304,
+      "group": "C"
+    },
+    {
+      "id": 13,
+      "name": "Samuel Jobbins",
+      "fplId": 1472950,
+      "group": "D"
+    },
+    {
+      "id": 14,
+      "name": "Jack Wellon",
+      "fplId": 142150,
+      "group": "D"
+    },
+    {
+      "id": 15,
+      "name": "Danny Windsor",
+      "fplId": 24746,
+      "group": "D"
+    },
+    {
+      "id": 16,
+      "name": "Christian Smith-Rose",
+      "fplId": 12878,
+      "group": "D"
+    },
+    {
+      "id": 17,
+      "name": "Leon Johnson",
+      "fplId": 2754371,
+      "group": "E"
+    },
+    {
+      "id": 18,
+      "name": "Ryan Upward",
+      "fplId": 2722562,
+      "group": "E"
+    },
+    {
+      "id": 19,
+      "name": "Lee Devonshire",
+      "fplId": 559784,
+      "group": "E"
+    },
+    {
+      "id": 20,
+      "name": "Leon Antoine",
+      "fplId": 2634981,
+      "group": "E"
+    },
+    {
+      "id": 21,
+      "name": "Preston Edwards",
+      "fplId": 58801,
+      "group": "F"
+    },
+    {
+      "id": 22,
+      "name": "Rak Chauda",
+      "fplId": 608091,
+      "group": "F"
+    },
+    {
+      "id": 23,
+      "name": "Sammy Bounaouara",
+      "fplId": 1532295,
+      "group": "F"
+    },
+    {
+      "id": 24,
+      "name": "Dan Huxley",
+      "fplId": 1267335,
+      "group": "F"
+    },
+    {
+      "id": 25,
+      "name": "Cameron Butt",
+      "fplId": 233847,
+      "group": "G"
+    },
+    {
+      "id": 26,
+      "name": "Josh Williams",
+      "fplId": 278195,
+      "group": "G"
+    },
+    {
+      "id": 27,
+      "name": "Richard Carr",
+      "fplId": 1987263,
+      "group": "G"
+    },
+    {
+      "id": 28,
+      "name": "Sam Woodcock",
+      "fplId": 86054,
+      "group": "G"
+    },
+    {
+      "id": 29,
+      "name": "Justin Maynard",
+      "fplId": 4191804,
+      "group": "H"
+    },
+    {
+      "id": 30,
+      "name": "Luke Mcmanus",
+      "fplId": 505660,
+      "group": "H"
+    },
+    {
+      "id": 31,
+      "name": "Lee Hicks",
+      "fplId": 2412253,
+      "group": "H"
+    },
+    {
+      "id": 32,
+      "name": "Gbenga Ladega",
+      "fplId": 2737591,
+      "group": "H"
+    }
+  ],
+  "matchdays": [
+    {
+      "matchday": 1,
+      "fplGameweek": 1,
+      "stage": "group",
+      "label": "Matchday 1"
+    },
+    {
+      "matchday": 2,
+      "fplGameweek": 2,
+      "stage": "group",
+      "label": "Matchday 2"
+    },
+    {
+      "matchday": 3,
+      "fplGameweek": 3,
+      "stage": "group",
+      "label": "Matchday 3"
+    },
+    {
+      "matchday": 4,
+      "fplGameweek": 4,
+      "stage": "group",
+      "label": "Matchday 4"
+    },
+    {
+      "matchday": 5,
+      "fplGameweek": 5,
+      "stage": "group",
+      "label": "Matchday 5"
+    },
+    {
+      "matchday": 6,
+      "fplGameweek": 6,
+      "stage": "group",
+      "label": "Matchday 6"
+    },
+    {
+      "matchday": 7,
+      "fplGameweek": 7,
+      "stage": "round-of-16",
+      "label": "Round of 16 · Leg 1",
+      "leg": 1
+    },
+    {
+      "matchday": 8,
+      "fplGameweek": 8,
+      "stage": "round-of-16",
+      "label": "Round of 16 · Leg 2",
+      "leg": 2
+    },
+    {
+      "matchday": 9,
+      "fplGameweek": 9,
+      "stage": "quarter-final",
+      "label": "Quarter-final · Leg 1",
+      "leg": 1
+    },
+    {
+      "matchday": 10,
+      "fplGameweek": 10,
+      "stage": "quarter-final",
+      "label": "Quarter-final · Leg 2",
+      "leg": 2
+    },
+    {
+      "matchday": 11,
+      "fplGameweek": 11,
+      "stage": "semi-final",
+      "label": "Semi-final · Leg 1",
+      "leg": 1
+    },
+    {
+      "matchday": 12,
+      "fplGameweek": 12,
+      "stage": "semi-final",
+      "label": "Semi-final · Leg 2",
+      "leg": 2
+    },
+    {
+      "matchday": 13,
+      "fplGameweek": 13,
+      "stage": "final",
+      "label": "Final"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "A-MD1-1",
+      "stage": "group",
+      "group": "A",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 1,
+      "awayId": 2
+    },
+    {
+      "id": "A-MD1-2",
+      "stage": "group",
+      "group": "A",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 3,
+      "awayId": 4
+    },
+    {
+      "id": "B-MD1-1",
+      "stage": "group",
+      "group": "B",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 5,
+      "awayId": 6
+    },
+    {
+      "id": "B-MD1-2",
+      "stage": "group",
+      "group": "B",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 7,
+      "awayId": 8
+    },
+    {
+      "id": "C-MD1-1",
+      "stage": "group",
+      "group": "C",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 9,
+      "awayId": 10
+    },
+    {
+      "id": "C-MD1-2",
+      "stage": "group",
+      "group": "C",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 11,
+      "awayId": 12
+    },
+    {
+      "id": "D-MD1-1",
+      "stage": "group",
+      "group": "D",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 13,
+      "awayId": 14
+    },
+    {
+      "id": "D-MD1-2",
+      "stage": "group",
+      "group": "D",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 15,
+      "awayId": 16
+    },
+    {
+      "id": "E-MD1-1",
+      "stage": "group",
+      "group": "E",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 17,
+      "awayId": 18
+    },
+    {
+      "id": "E-MD1-2",
+      "stage": "group",
+      "group": "E",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 19,
+      "awayId": 20
+    },
+    {
+      "id": "F-MD1-1",
+      "stage": "group",
+      "group": "F",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 21,
+      "awayId": 22
+    },
+    {
+      "id": "F-MD1-2",
+      "stage": "group",
+      "group": "F",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 23,
+      "awayId": 24
+    },
+    {
+      "id": "G-MD1-1",
+      "stage": "group",
+      "group": "G",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 25,
+      "awayId": 26
+    },
+    {
+      "id": "G-MD1-2",
+      "stage": "group",
+      "group": "G",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 27,
+      "awayId": 28
+    },
+    {
+      "id": "H-MD1-1",
+      "stage": "group",
+      "group": "H",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 29,
+      "awayId": 30
+    },
+    {
+      "id": "H-MD1-2",
+      "stage": "group",
+      "group": "H",
+      "matchday": 1,
+      "fplGameweek": 1,
+      "homeId": 31,
+      "awayId": 32
+    },
+    {
+      "id": "A-MD2-1",
+      "stage": "group",
+      "group": "A",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 1,
+      "awayId": 3
+    },
+    {
+      "id": "A-MD2-2",
+      "stage": "group",
+      "group": "A",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 4,
+      "awayId": 2
+    },
+    {
+      "id": "B-MD2-1",
+      "stage": "group",
+      "group": "B",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 5,
+      "awayId": 7
+    },
+    {
+      "id": "B-MD2-2",
+      "stage": "group",
+      "group": "B",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 8,
+      "awayId": 6
+    },
+    {
+      "id": "C-MD2-1",
+      "stage": "group",
+      "group": "C",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 9,
+      "awayId": 11
+    },
+    {
+      "id": "C-MD2-2",
+      "stage": "group",
+      "group": "C",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 12,
+      "awayId": 10
+    },
+    {
+      "id": "D-MD2-1",
+      "stage": "group",
+      "group": "D",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 13,
+      "awayId": 15
+    },
+    {
+      "id": "D-MD2-2",
+      "stage": "group",
+      "group": "D",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 16,
+      "awayId": 14
+    },
+    {
+      "id": "E-MD2-1",
+      "stage": "group",
+      "group": "E",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 17,
+      "awayId": 19
+    },
+    {
+      "id": "E-MD2-2",
+      "stage": "group",
+      "group": "E",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 20,
+      "awayId": 18
+    },
+    {
+      "id": "F-MD2-1",
+      "stage": "group",
+      "group": "F",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 21,
+      "awayId": 23
+    },
+    {
+      "id": "F-MD2-2",
+      "stage": "group",
+      "group": "F",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 24,
+      "awayId": 22
+    },
+    {
+      "id": "G-MD2-1",
+      "stage": "group",
+      "group": "G",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 25,
+      "awayId": 27
+    },
+    {
+      "id": "G-MD2-2",
+      "stage": "group",
+      "group": "G",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 28,
+      "awayId": 26
+    },
+    {
+      "id": "H-MD2-1",
+      "stage": "group",
+      "group": "H",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 29,
+      "awayId": 31
+    },
+    {
+      "id": "H-MD2-2",
+      "stage": "group",
+      "group": "H",
+      "matchday": 2,
+      "fplGameweek": 2,
+      "homeId": 32,
+      "awayId": 30
+    },
+    {
+      "id": "A-MD3-1",
+      "stage": "group",
+      "group": "A",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 1,
+      "awayId": 4
+    },
+    {
+      "id": "A-MD3-2",
+      "stage": "group",
+      "group": "A",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 2,
+      "awayId": 3
+    },
+    {
+      "id": "B-MD3-1",
+      "stage": "group",
+      "group": "B",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 5,
+      "awayId": 8
+    },
+    {
+      "id": "B-MD3-2",
+      "stage": "group",
+      "group": "B",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 6,
+      "awayId": 7
+    },
+    {
+      "id": "C-MD3-1",
+      "stage": "group",
+      "group": "C",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 9,
+      "awayId": 12
+    },
+    {
+      "id": "C-MD3-2",
+      "stage": "group",
+      "group": "C",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 10,
+      "awayId": 11
+    },
+    {
+      "id": "D-MD3-1",
+      "stage": "group",
+      "group": "D",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 13,
+      "awayId": 16
+    },
+    {
+      "id": "D-MD3-2",
+      "stage": "group",
+      "group": "D",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 14,
+      "awayId": 15
+    },
+    {
+      "id": "E-MD3-1",
+      "stage": "group",
+      "group": "E",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 17,
+      "awayId": 20
+    },
+    {
+      "id": "E-MD3-2",
+      "stage": "group",
+      "group": "E",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 18,
+      "awayId": 19
+    },
+    {
+      "id": "F-MD3-1",
+      "stage": "group",
+      "group": "F",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 21,
+      "awayId": 24
+    },
+    {
+      "id": "F-MD3-2",
+      "stage": "group",
+      "group": "F",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 22,
+      "awayId": 23
+    },
+    {
+      "id": "G-MD3-1",
+      "stage": "group",
+      "group": "G",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 25,
+      "awayId": 28
+    },
+    {
+      "id": "G-MD3-2",
+      "stage": "group",
+      "group": "G",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 26,
+      "awayId": 27
+    },
+    {
+      "id": "H-MD3-1",
+      "stage": "group",
+      "group": "H",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 29,
+      "awayId": 32
+    },
+    {
+      "id": "H-MD3-2",
+      "stage": "group",
+      "group": "H",
+      "matchday": 3,
+      "fplGameweek": 3,
+      "homeId": 30,
+      "awayId": 31
+    },
+    {
+      "id": "A-MD4-1",
+      "stage": "group",
+      "group": "A",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 2,
+      "awayId": 1
+    },
+    {
+      "id": "A-MD4-2",
+      "stage": "group",
+      "group": "A",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 4,
+      "awayId": 3
+    },
+    {
+      "id": "B-MD4-1",
+      "stage": "group",
+      "group": "B",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 6,
+      "awayId": 5
+    },
+    {
+      "id": "B-MD4-2",
+      "stage": "group",
+      "group": "B",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 8,
+      "awayId": 7
+    },
+    {
+      "id": "C-MD4-1",
+      "stage": "group",
+      "group": "C",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 10,
+      "awayId": 9
+    },
+    {
+      "id": "C-MD4-2",
+      "stage": "group",
+      "group": "C",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 12,
+      "awayId": 11
+    },
+    {
+      "id": "D-MD4-1",
+      "stage": "group",
+      "group": "D",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 14,
+      "awayId": 13
+    },
+    {
+      "id": "D-MD4-2",
+      "stage": "group",
+      "group": "D",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 16,
+      "awayId": 15
+    },
+    {
+      "id": "E-MD4-1",
+      "stage": "group",
+      "group": "E",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 18,
+      "awayId": 17
+    },
+    {
+      "id": "E-MD4-2",
+      "stage": "group",
+      "group": "E",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 20,
+      "awayId": 19
+    },
+    {
+      "id": "F-MD4-1",
+      "stage": "group",
+      "group": "F",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 22,
+      "awayId": 21
+    },
+    {
+      "id": "F-MD4-2",
+      "stage": "group",
+      "group": "F",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 24,
+      "awayId": 23
+    },
+    {
+      "id": "G-MD4-1",
+      "stage": "group",
+      "group": "G",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 26,
+      "awayId": 25
+    },
+    {
+      "id": "G-MD4-2",
+      "stage": "group",
+      "group": "G",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 28,
+      "awayId": 27
+    },
+    {
+      "id": "H-MD4-1",
+      "stage": "group",
+      "group": "H",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 30,
+      "awayId": 29
+    },
+    {
+      "id": "H-MD4-2",
+      "stage": "group",
+      "group": "H",
+      "matchday": 4,
+      "fplGameweek": 4,
+      "homeId": 32,
+      "awayId": 31
+    },
+    {
+      "id": "A-MD5-1",
+      "stage": "group",
+      "group": "A",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 3,
+      "awayId": 1
+    },
+    {
+      "id": "A-MD5-2",
+      "stage": "group",
+      "group": "A",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 2,
+      "awayId": 4
+    },
+    {
+      "id": "B-MD5-1",
+      "stage": "group",
+      "group": "B",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 7,
+      "awayId": 5
+    },
+    {
+      "id": "B-MD5-2",
+      "stage": "group",
+      "group": "B",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 6,
+      "awayId": 8
+    },
+    {
+      "id": "C-MD5-1",
+      "stage": "group",
+      "group": "C",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 11,
+      "awayId": 9
+    },
+    {
+      "id": "C-MD5-2",
+      "stage": "group",
+      "group": "C",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 10,
+      "awayId": 12
+    },
+    {
+      "id": "D-MD5-1",
+      "stage": "group",
+      "group": "D",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 15,
+      "awayId": 13
+    },
+    {
+      "id": "D-MD5-2",
+      "stage": "group",
+      "group": "D",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 14,
+      "awayId": 16
+    },
+    {
+      "id": "E-MD5-1",
+      "stage": "group",
+      "group": "E",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 19,
+      "awayId": 17
+    },
+    {
+      "id": "E-MD5-2",
+      "stage": "group",
+      "group": "E",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 18,
+      "awayId": 20
+    },
+    {
+      "id": "F-MD5-1",
+      "stage": "group",
+      "group": "F",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 23,
+      "awayId": 21
+    },
+    {
+      "id": "F-MD5-2",
+      "stage": "group",
+      "group": "F",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 22,
+      "awayId": 24
+    },
+    {
+      "id": "G-MD5-1",
+      "stage": "group",
+      "group": "G",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 27,
+      "awayId": 25
+    },
+    {
+      "id": "G-MD5-2",
+      "stage": "group",
+      "group": "G",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 26,
+      "awayId": 28
+    },
+    {
+      "id": "H-MD5-1",
+      "stage": "group",
+      "group": "H",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 31,
+      "awayId": 29
+    },
+    {
+      "id": "H-MD5-2",
+      "stage": "group",
+      "group": "H",
+      "matchday": 5,
+      "fplGameweek": 5,
+      "homeId": 30,
+      "awayId": 32
+    },
+    {
+      "id": "A-MD6-1",
+      "stage": "group",
+      "group": "A",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 4,
+      "awayId": 1
+    },
+    {
+      "id": "A-MD6-2",
+      "stage": "group",
+      "group": "A",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 3,
+      "awayId": 2
+    },
+    {
+      "id": "B-MD6-1",
+      "stage": "group",
+      "group": "B",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 8,
+      "awayId": 5
+    },
+    {
+      "id": "B-MD6-2",
+      "stage": "group",
+      "group": "B",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 7,
+      "awayId": 6
+    },
+    {
+      "id": "C-MD6-1",
+      "stage": "group",
+      "group": "C",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 12,
+      "awayId": 9
+    },
+    {
+      "id": "C-MD6-2",
+      "stage": "group",
+      "group": "C",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 11,
+      "awayId": 10
+    },
+    {
+      "id": "D-MD6-1",
+      "stage": "group",
+      "group": "D",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 16,
+      "awayId": 13
+    },
+    {
+      "id": "D-MD6-2",
+      "stage": "group",
+      "group": "D",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 15,
+      "awayId": 14
+    },
+    {
+      "id": "E-MD6-1",
+      "stage": "group",
+      "group": "E",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 20,
+      "awayId": 17
+    },
+    {
+      "id": "E-MD6-2",
+      "stage": "group",
+      "group": "E",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 19,
+      "awayId": 18
+    },
+    {
+      "id": "F-MD6-1",
+      "stage": "group",
+      "group": "F",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 24,
+      "awayId": 21
+    },
+    {
+      "id": "F-MD6-2",
+      "stage": "group",
+      "group": "F",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 23,
+      "awayId": 22
+    },
+    {
+      "id": "G-MD6-1",
+      "stage": "group",
+      "group": "G",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 28,
+      "awayId": 25
+    },
+    {
+      "id": "G-MD6-2",
+      "stage": "group",
+      "group": "G",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 27,
+      "awayId": 26
+    },
+    {
+      "id": "H-MD6-1",
+      "stage": "group",
+      "group": "H",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 32,
+      "awayId": 29
+    },
+    {
+      "id": "H-MD6-2",
+      "stage": "group",
+      "group": "H",
+      "matchday": 6,
+      "fplGameweek": 6,
+      "homeId": 31,
+      "awayId": 30
+    },
+    {
+      "id": "R16-1-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 7,
+      "homeId": 24,
+      "awayId": 32,
+      "leg": 1
+    },
+    {
+      "id": "R16-1-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 8,
+      "homeId": 32,
+      "awayId": 24,
+      "leg": 2
+    },
+    {
+      "id": "R16-2-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 7,
+      "homeId": 27,
+      "awayId": 2,
+      "leg": 1
+    },
+    {
+      "id": "R16-2-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 8,
+      "homeId": 2,
+      "awayId": 27,
+      "leg": 2
+    },
+    {
+      "id": "R16-3-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 7,
+      "homeId": 30,
+      "awayId": 25,
+      "leg": 1
+    },
+    {
+      "id": "R16-3-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 8,
+      "homeId": 25,
+      "awayId": 30,
+      "leg": 2
+    },
+    {
+      "id": "R16-4-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 7,
+      "homeId": 18,
+      "awayId": 22,
+      "leg": 1
+    },
+    {
+      "id": "R16-4-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 8,
+      "homeId": 22,
+      "awayId": 18,
+      "leg": 2
+    },
+    {
+      "id": "R16-5-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 7,
+      "homeId": 3,
+      "awayId": 17,
+      "leg": 1
+    },
+    {
+      "id": "R16-5-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 8,
+      "homeId": 17,
+      "awayId": 3,
+      "leg": 2
+    },
+    {
+      "id": "R16-6-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 7,
+      "homeId": 11,
+      "awayId": 16,
+      "leg": 1
+    },
+    {
+      "id": "R16-6-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 8,
+      "homeId": 16,
+      "awayId": 11,
+      "leg": 2
+    },
+    {
+      "id": "R16-7-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 7,
+      "homeId": 15,
+      "awayId": 7,
+      "leg": 1
+    },
+    {
+      "id": "R16-7-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 8,
+      "homeId": 7,
+      "awayId": 15,
+      "leg": 2
+    },
+    {
+      "id": "R16-8-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 7,
+      "homeId": 5,
+      "awayId": 10,
+      "leg": 1
+    },
+    {
+      "id": "R16-8-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 8,
+      "homeId": 10,
+      "awayId": 5,
+      "leg": 2
+    },
+    {
+      "id": "QF-1-L1",
+      "stage": "quarter-final",
+      "matchday": 9,
+      "fplGameweek": 9,
+      "homeId": 15,
+      "awayId": 17,
+      "leg": 1
+    },
+    {
+      "id": "QF-1-L2",
+      "stage": "quarter-final",
+      "matchday": 10,
+      "fplGameweek": 10,
+      "homeId": 17,
+      "awayId": 15,
+      "leg": 2
+    },
+    {
+      "id": "QF-2-L1",
+      "stage": "quarter-final",
+      "matchday": 9,
+      "fplGameweek": 9,
+      "homeId": 2,
+      "awayId": 25,
+      "leg": 1
+    },
+    {
+      "id": "QF-2-L2",
+      "stage": "quarter-final",
+      "matchday": 10,
+      "fplGameweek": 10,
+      "homeId": 25,
+      "awayId": 2,
+      "leg": 2
+    },
+    {
+      "id": "QF-3-L1",
+      "stage": "quarter-final",
+      "matchday": 9,
+      "fplGameweek": 9,
+      "homeId": 24,
+      "awayId": 16,
+      "leg": 1
+    },
+    {
+      "id": "QF-3-L2",
+      "stage": "quarter-final",
+      "matchday": 10,
+      "fplGameweek": 10,
+      "homeId": 16,
+      "awayId": 24,
+      "leg": 2
+    },
+    {
+      "id": "QF-4-L1",
+      "stage": "quarter-final",
+      "matchday": 9,
+      "fplGameweek": 9,
+      "homeId": 22,
+      "awayId": 5,
+      "leg": 1
+    },
+    {
+      "id": "QF-4-L2",
+      "stage": "quarter-final",
+      "matchday": 10,
+      "fplGameweek": 10,
+      "homeId": 5,
+      "awayId": 22,
+      "leg": 2
+    },
+    {
+      "id": "SF-1-L1",
+      "stage": "semi-final",
+      "matchday": 11,
+      "fplGameweek": 11,
+      "homeId": 2,
+      "awayId": 22,
+      "leg": 1
+    },
+    {
+      "id": "SF-1-L2",
+      "stage": "semi-final",
+      "matchday": 12,
+      "fplGameweek": 12,
+      "homeId": 22,
+      "awayId": 2,
+      "leg": 2
+    },
+    {
+      "id": "SF-2-L1",
+      "stage": "semi-final",
+      "matchday": 11,
+      "fplGameweek": 11,
+      "homeId": 24,
+      "awayId": 17,
+      "leg": 1
+    },
+    {
+      "id": "SF-2-L2",
+      "stage": "semi-final",
+      "matchday": 12,
+      "fplGameweek": 12,
+      "homeId": 17,
+      "awayId": 24,
+      "leg": 2
+    },
+    {
+      "id": "F-1-L1",
+      "stage": "final",
+      "matchday": 13,
+      "fplGameweek": 13,
+      "homeId": 2,
+      "awayId": 17
+    }
+  ],
+  "knockoutTies": [
+    {
+      "id": "R16-1",
+      "stage": "round-of-16",
+      "playerOneId": 32,
+      "playerTwoId": 24,
+      "firstLegFixtureId": "R16-1-L1",
+      "secondLegFixtureId": "R16-1-L2"
+    },
+    {
+      "id": "R16-2",
+      "stage": "round-of-16",
+      "playerOneId": 2,
+      "playerTwoId": 27,
+      "firstLegFixtureId": "R16-2-L1",
+      "secondLegFixtureId": "R16-2-L2"
+    },
+    {
+      "id": "R16-3",
+      "stage": "round-of-16",
+      "playerOneId": 25,
+      "playerTwoId": 30,
+      "firstLegFixtureId": "R16-3-L1",
+      "secondLegFixtureId": "R16-3-L2"
+    },
+    {
+      "id": "R16-4",
+      "stage": "round-of-16",
+      "playerOneId": 22,
+      "playerTwoId": 18,
+      "firstLegFixtureId": "R16-4-L1",
+      "secondLegFixtureId": "R16-4-L2"
+    },
+    {
+      "id": "R16-5",
+      "stage": "round-of-16",
+      "playerOneId": 17,
+      "playerTwoId": 3,
+      "firstLegFixtureId": "R16-5-L1",
+      "secondLegFixtureId": "R16-5-L2"
+    },
+    {
+      "id": "R16-6",
+      "stage": "round-of-16",
+      "playerOneId": 16,
+      "playerTwoId": 11,
+      "firstLegFixtureId": "R16-6-L1",
+      "secondLegFixtureId": "R16-6-L2"
+    },
+    {
+      "id": "R16-7",
+      "stage": "round-of-16",
+      "playerOneId": 7,
+      "playerTwoId": 15,
+      "firstLegFixtureId": "R16-7-L1",
+      "secondLegFixtureId": "R16-7-L2"
+    },
+    {
+      "id": "R16-8",
+      "stage": "round-of-16",
+      "playerOneId": 10,
+      "playerTwoId": 5,
+      "firstLegFixtureId": "R16-8-L1",
+      "secondLegFixtureId": "R16-8-L2"
+    },
+    {
+      "id": "QF-1",
+      "stage": "quarter-final",
+      "playerOneId": 15,
+      "playerTwoId": 17,
+      "firstLegFixtureId": "QF-1-L1",
+      "secondLegFixtureId": "QF-1-L2"
+    },
+    {
+      "id": "QF-2",
+      "stage": "quarter-final",
+      "playerOneId": 2,
+      "playerTwoId": 25,
+      "firstLegFixtureId": "QF-2-L1",
+      "secondLegFixtureId": "QF-2-L2"
+    },
+    {
+      "id": "QF-3",
+      "stage": "quarter-final",
+      "playerOneId": 24,
+      "playerTwoId": 16,
+      "firstLegFixtureId": "QF-3-L1",
+      "secondLegFixtureId": "QF-3-L2"
+    },
+    {
+      "id": "QF-4",
+      "stage": "quarter-final",
+      "playerOneId": 22,
+      "playerTwoId": 5,
+      "firstLegFixtureId": "QF-4-L1",
+      "secondLegFixtureId": "QF-4-L2"
+    },
+    {
+      "id": "SF-1",
+      "stage": "semi-final",
+      "playerOneId": 2,
+      "playerTwoId": 22,
+      "firstLegFixtureId": "SF-1-L1",
+      "secondLegFixtureId": "SF-1-L2"
+    },
+    {
+      "id": "SF-2",
+      "stage": "semi-final",
+      "playerOneId": 24,
+      "playerTwoId": 17,
+      "firstLegFixtureId": "SF-2-L1",
+      "secondLegFixtureId": "SF-2-L2"
+    },
+    {
+      "id": "F-1",
+      "stage": "final",
+      "playerOneId": 2,
+      "playerTwoId": 17,
+      "firstLegFixtureId": "F-1-L1"
+    }
+  ],
+  "scores": {
+    "1": {
+      "frozenAt": "2026-08-25T18:00:35.964Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 1,
+          "points": 48,
+          "transferCost": 0,
+          "netPoints": 48,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 1,
+          "points": 67,
+          "transferCost": 0,
+          "netPoints": 67,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 1,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 1,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 1,
+          "points": 71,
+          "transferCost": 0,
+          "netPoints": 71,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 1,
+          "points": 53,
+          "transferCost": 0,
+          "netPoints": 53,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 1,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 1,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 1,
+          "points": 61,
+          "transferCost": 0,
+          "netPoints": 61,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 1,
+          "points": 73,
+          "transferCost": 0,
+          "netPoints": 73,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 1,
+          "points": 55,
+          "transferCost": 0,
+          "netPoints": 55,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 1,
+          "points": 45,
+          "transferCost": 0,
+          "netPoints": 45,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 1,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 1,
+          "points": 78,
+          "transferCost": 0,
+          "netPoints": 78,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 1,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 1,
+          "points": 45,
+          "transferCost": 0,
+          "netPoints": 45,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 1,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 1,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 1,
+          "points": 53,
+          "transferCost": 0,
+          "netPoints": 53,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 1,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 1,
+          "points": 52,
+          "transferCost": 0,
+          "netPoints": 52,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 1,
+          "points": 67,
+          "transferCost": 0,
+          "netPoints": 67,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 1,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 1,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 1,
+          "points": 55,
+          "transferCost": 0,
+          "netPoints": 55,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 1,
+          "points": 63,
+          "transferCost": 0,
+          "netPoints": 63,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 1,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 1,
+          "points": 30,
+          "transferCost": 0,
+          "netPoints": 30,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 1,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 1,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 1,
+          "points": 36,
+          "transferCost": 0,
+          "netPoints": 36,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 1,
+          "points": 53,
+          "transferCost": 0,
+          "netPoints": 53,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "2": {
+      "frozenAt": "2026-09-02T08:10:59.629Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 2,
+          "points": 119,
+          "transferCost": 0,
+          "netPoints": 119,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 2,
+          "points": 103,
+          "transferCost": 0,
+          "netPoints": 103,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 2,
+          "points": 110,
+          "transferCost": 0,
+          "netPoints": 110,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 2,
+          "points": 98,
+          "transferCost": 0,
+          "netPoints": 98,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 2,
+          "points": 103,
+          "transferCost": 0,
+          "netPoints": 103,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 2,
+          "points": 115,
+          "transferCost": 0,
+          "netPoints": 115,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 2,
+          "points": 108,
+          "transferCost": 0,
+          "netPoints": 108,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 2,
+          "points": 83,
+          "transferCost": 4,
+          "netPoints": 79,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 2,
+          "points": 86,
+          "transferCost": 0,
+          "netPoints": 86,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 2,
+          "points": 117,
+          "transferCost": 0,
+          "netPoints": 117,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 2,
+          "points": 76,
+          "transferCost": 0,
+          "netPoints": 76,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 2,
+          "points": 98,
+          "transferCost": 0,
+          "netPoints": 98,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 2,
+          "points": 112,
+          "transferCost": 0,
+          "netPoints": 112,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 2,
+          "points": 105,
+          "transferCost": 0,
+          "netPoints": 105,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 2,
+          "points": 92,
+          "transferCost": 0,
+          "netPoints": 92,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 2,
+          "points": 115,
+          "transferCost": 0,
+          "netPoints": 115,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 2,
+          "points": 120,
+          "transferCost": 0,
+          "netPoints": 120,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 2,
+          "points": 122,
+          "transferCost": 0,
+          "netPoints": 122,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 2,
+          "points": 97,
+          "transferCost": 0,
+          "netPoints": 97,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 2,
+          "points": 107,
+          "transferCost": 0,
+          "netPoints": 107,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 2,
+          "points": 106,
+          "transferCost": 0,
+          "netPoints": 106,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 2,
+          "points": 86,
+          "transferCost": 0,
+          "netPoints": 86,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 2,
+          "points": 112,
+          "transferCost": 0,
+          "netPoints": 112,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 2,
+          "points": 67,
+          "transferCost": 0,
+          "netPoints": 67,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 2,
+          "points": 114,
+          "transferCost": 0,
+          "netPoints": 114,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 2,
+          "points": 100,
+          "transferCost": 0,
+          "netPoints": 100,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 2,
+          "points": 94,
+          "transferCost": 0,
+          "netPoints": 94,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 2,
+          "points": 100,
+          "transferCost": 0,
+          "netPoints": 100,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 2,
+          "points": 100,
+          "transferCost": 0,
+          "netPoints": 100,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 2,
+          "points": 94,
+          "transferCost": 0,
+          "netPoints": 94,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 2,
+          "points": 59,
+          "transferCost": 4,
+          "netPoints": 55,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 2,
+          "points": 113,
+          "transferCost": 0,
+          "netPoints": 113,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "3": {
+      "frozenAt": "2026-09-08T17:02:41.235Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 3,
+          "points": 38,
+          "transferCost": 0,
+          "netPoints": 38,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 3,
+          "points": 46,
+          "transferCost": 0,
+          "netPoints": 46,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 3,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 3,
+          "points": 45,
+          "transferCost": 0,
+          "netPoints": 45,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 3,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 3,
+          "points": 46,
+          "transferCost": 0,
+          "netPoints": 46,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 3,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 3,
+          "points": 40,
+          "transferCost": 0,
+          "netPoints": 40,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 3,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 3,
+          "points": 48,
+          "transferCost": 0,
+          "netPoints": 48,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 3,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 3,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 3,
+          "points": 42,
+          "transferCost": 0,
+          "netPoints": 42,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 3,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 3,
+          "points": 43,
+          "transferCost": 0,
+          "netPoints": 43,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 3,
+          "points": 67,
+          "transferCost": 0,
+          "netPoints": 67,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 3,
+          "points": 56,
+          "transferCost": 0,
+          "netPoints": 56,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 3,
+          "points": 46,
+          "transferCost": 0,
+          "netPoints": 46,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 3,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 3,
+          "points": 32,
+          "transferCost": 4,
+          "netPoints": 28,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 3,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 3,
+          "points": 66,
+          "transferCost": 0,
+          "netPoints": 66,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 3,
+          "points": 42,
+          "transferCost": 0,
+          "netPoints": 42,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 3,
+          "points": 78,
+          "transferCost": 0,
+          "netPoints": 78,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 3,
+          "points": 44,
+          "transferCost": 0,
+          "netPoints": 44,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 3,
+          "points": 34,
+          "transferCost": 0,
+          "netPoints": 34,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 3,
+          "points": 54,
+          "transferCost": 4,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 3,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 3,
+          "points": 57,
+          "transferCost": 0,
+          "netPoints": 57,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 3,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 3,
+          "points": 61,
+          "transferCost": 0,
+          "netPoints": 61,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 3,
+          "points": 44,
+          "transferCost": 0,
+          "netPoints": 44,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "4": {
+      "frozenAt": "2026-09-18T15:16:12.566Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 4,
+          "points": 90,
+          "transferCost": 0,
+          "netPoints": 90,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 4,
+          "points": 85,
+          "transferCost": 0,
+          "netPoints": 85,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 4,
+          "points": 79,
+          "transferCost": 0,
+          "netPoints": 79,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 4,
+          "points": 67,
+          "transferCost": 0,
+          "netPoints": 67,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 4,
+          "points": 69,
+          "transferCost": 0,
+          "netPoints": 69,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 4,
+          "points": 90,
+          "transferCost": 0,
+          "netPoints": 90,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 4,
+          "points": 87,
+          "transferCost": 0,
+          "netPoints": 87,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 4,
+          "points": 100,
+          "transferCost": 4,
+          "netPoints": 96,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 4,
+          "points": 84,
+          "transferCost": 0,
+          "netPoints": 84,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 4,
+          "points": 84,
+          "transferCost": 0,
+          "netPoints": 84,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 4,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 4,
+          "points": 93,
+          "transferCost": 0,
+          "netPoints": 93,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 4,
+          "points": 77,
+          "transferCost": 0,
+          "netPoints": 77,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 4,
+          "points": 80,
+          "transferCost": 0,
+          "netPoints": 80,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 4,
+          "points": 87,
+          "transferCost": 0,
+          "netPoints": 87,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 4,
+          "points": 69,
+          "transferCost": 0,
+          "netPoints": 69,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 4,
+          "points": 98,
+          "transferCost": 0,
+          "netPoints": 98,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 4,
+          "points": 75,
+          "transferCost": 4,
+          "netPoints": 71,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 4,
+          "points": 72,
+          "transferCost": 0,
+          "netPoints": 72,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 4,
+          "points": 81,
+          "transferCost": 0,
+          "netPoints": 81,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 4,
+          "points": 73,
+          "transferCost": 0,
+          "netPoints": 73,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 4,
+          "points": 88,
+          "transferCost": 0,
+          "netPoints": 88,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 4,
+          "points": 88,
+          "transferCost": 0,
+          "netPoints": 88,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 4,
+          "points": 65,
+          "transferCost": 0,
+          "netPoints": 65,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 4,
+          "points": 70,
+          "transferCost": 0,
+          "netPoints": 70,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 4,
+          "points": 43,
+          "transferCost": 0,
+          "netPoints": 43,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 4,
+          "points": 65,
+          "transferCost": 0,
+          "netPoints": 65,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 4,
+          "points": 74,
+          "transferCost": 0,
+          "netPoints": 74,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 4,
+          "points": 68,
+          "transferCost": 0,
+          "netPoints": 68,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 4,
+          "points": 100,
+          "transferCost": 0,
+          "netPoints": 100,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 4,
+          "points": 76,
+          "transferCost": 0,
+          "netPoints": 76,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 4,
+          "points": 89,
+          "transferCost": 0,
+          "netPoints": 89,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "5": {
+      "frozenAt": "2026-10-10T09:19:55.793Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 5,
+          "points": 48,
+          "transferCost": 0,
+          "netPoints": 48,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 5,
+          "points": 46,
+          "transferCost": 0,
+          "netPoints": 46,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 5,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 5,
+          "points": 43,
+          "transferCost": 0,
+          "netPoints": 43,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 5,
+          "points": 44,
+          "transferCost": 0,
+          "netPoints": 44,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 5,
+          "points": 38,
+          "transferCost": 0,
+          "netPoints": 38,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 5,
+          "points": 44,
+          "transferCost": 0,
+          "netPoints": 44,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 5,
+          "points": 65,
+          "transferCost": 0,
+          "netPoints": 65,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 5,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 5,
+          "points": 45,
+          "transferCost": 0,
+          "netPoints": 45,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 5,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 5,
+          "points": 42,
+          "transferCost": 0,
+          "netPoints": 42,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 5,
+          "points": 42,
+          "transferCost": 0,
+          "netPoints": 42,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 5,
+          "points": 44,
+          "transferCost": 0,
+          "netPoints": 44,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 5,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 5,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 5,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 5,
+          "points": 51,
+          "transferCost": 0,
+          "netPoints": 51,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 5,
+          "points": 51,
+          "transferCost": 0,
+          "netPoints": 51,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 5,
+          "points": 28,
+          "transferCost": 0,
+          "netPoints": 28,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 5,
+          "points": 51,
+          "transferCost": 0,
+          "netPoints": 51,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 5,
+          "points": 41,
+          "transferCost": 0,
+          "netPoints": 41,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 5,
+          "points": 46,
+          "transferCost": 0,
+          "netPoints": 46,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 5,
+          "points": 81,
+          "transferCost": 0,
+          "netPoints": 81,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 5,
+          "points": 32,
+          "transferCost": 0,
+          "netPoints": 32,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 5,
+          "points": 56,
+          "transferCost": 0,
+          "netPoints": 56,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 5,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 5,
+          "points": 56,
+          "transferCost": 0,
+          "netPoints": 56,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 5,
+          "points": 32,
+          "transferCost": 0,
+          "netPoints": 32,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 5,
+          "points": 48,
+          "transferCost": 0,
+          "netPoints": 48,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 5,
+          "points": 64,
+          "transferCost": 12,
+          "netPoints": 52,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 5,
+          "points": 34,
+          "transferCost": 0,
+          "netPoints": 34,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "6": {
+      "frozenAt": "2026-10-13T19:44:32.122Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 6,
+          "points": 76,
+          "transferCost": 0,
+          "netPoints": 76,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 6,
+          "points": 79,
+          "transferCost": 0,
+          "netPoints": 79,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 6,
+          "points": 64,
+          "transferCost": 0,
+          "netPoints": 64,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 6,
+          "points": 66,
+          "transferCost": 0,
+          "netPoints": 66,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 6,
+          "points": 68,
+          "transferCost": 0,
+          "netPoints": 68,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 6,
+          "points": 64,
+          "transferCost": 0,
+          "netPoints": 64,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 6,
+          "points": 80,
+          "transferCost": 0,
+          "netPoints": 80,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 6,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 6,
+          "points": 69,
+          "transferCost": 0,
+          "netPoints": 69,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 6,
+          "points": 69,
+          "transferCost": 0,
+          "netPoints": 69,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 6,
+          "points": 71,
+          "transferCost": 4,
+          "netPoints": 67,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 6,
+          "points": 68,
+          "transferCost": 0,
+          "netPoints": 68,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 6,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 6,
+          "points": 41,
+          "transferCost": 0,
+          "netPoints": 41,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 6,
+          "points": 66,
+          "transferCost": 0,
+          "netPoints": 66,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 6,
+          "points": 84,
+          "transferCost": 0,
+          "netPoints": 84,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 6,
+          "points": 83,
+          "transferCost": 0,
+          "netPoints": 83,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 6,
+          "points": 78,
+          "transferCost": 4,
+          "netPoints": 74,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 6,
+          "points": 51,
+          "transferCost": 0,
+          "netPoints": 51,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 6,
+          "points": 68,
+          "transferCost": 0,
+          "netPoints": 68,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 6,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 6,
+          "points": 63,
+          "transferCost": 0,
+          "netPoints": 63,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 6,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 6,
+          "points": 68,
+          "transferCost": 0,
+          "netPoints": 68,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 6,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 6,
+          "points": 66,
+          "transferCost": 0,
+          "netPoints": 66,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 6,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 6,
+          "points": 35,
+          "transferCost": 0,
+          "netPoints": 35,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 6,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 6,
+          "points": 66,
+          "transferCost": 0,
+          "netPoints": 66,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 6,
+          "points": 64,
+          "transferCost": 8,
+          "netPoints": 56,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 6,
+          "points": 92,
+          "transferCost": 0,
+          "netPoints": 92,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "7": {
+      "frozenAt": "2026-10-23T17:24:39.627Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 7,
+          "points": 72,
+          "transferCost": 0,
+          "netPoints": 72,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 7,
+          "points": 74,
+          "transferCost": 0,
+          "netPoints": 74,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 7,
+          "points": 67,
+          "transferCost": 0,
+          "netPoints": 67,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 7,
+          "points": 82,
+          "transferCost": 0,
+          "netPoints": 82,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 7,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 7,
+          "points": 63,
+          "transferCost": 0,
+          "netPoints": 63,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 7,
+          "points": 74,
+          "transferCost": 0,
+          "netPoints": 74,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 7,
+          "points": 65,
+          "transferCost": 0,
+          "netPoints": 65,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 7,
+          "points": 83,
+          "transferCost": 0,
+          "netPoints": 83,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 7,
+          "points": 74,
+          "transferCost": 64,
+          "netPoints": 10,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 7,
+          "points": 66,
+          "transferCost": 0,
+          "netPoints": 66,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 7,
+          "points": 63,
+          "transferCost": 0,
+          "netPoints": 63,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 7,
+          "points": 76,
+          "transferCost": 0,
+          "netPoints": 76,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 7,
+          "points": 80,
+          "transferCost": 0,
+          "netPoints": 80,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 7,
+          "points": 78,
+          "transferCost": 0,
+          "netPoints": 78,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 7,
+          "points": 83,
+          "transferCost": 0,
+          "netPoints": 83,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 7,
+          "points": 74,
+          "transferCost": 0,
+          "netPoints": 74,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 7,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 7,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 7,
+          "points": 72,
+          "transferCost": 0,
+          "netPoints": 72,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 7,
+          "points": 64,
+          "transferCost": 0,
+          "netPoints": 64,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 7,
+          "points": 68,
+          "transferCost": 0,
+          "netPoints": 68,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 7,
+          "points": 64,
+          "transferCost": 0,
+          "netPoints": 64,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 7,
+          "points": 57,
+          "transferCost": 0,
+          "netPoints": 57,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 7,
+          "points": 71,
+          "transferCost": 0,
+          "netPoints": 71,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 7,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 7,
+          "points": 70,
+          "transferCost": 0,
+          "netPoints": 70,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 7,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 7,
+          "points": 58,
+          "transferCost": 4,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 7,
+          "points": 73,
+          "transferCost": 0,
+          "netPoints": 73,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 7,
+          "points": 64,
+          "transferCost": 0,
+          "netPoints": 64,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 7,
+          "points": 77,
+          "transferCost": 0,
+          "netPoints": 77,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "8": {
+      "frozenAt": "2026-10-26T21:03:09.379Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 8,
+          "points": 56,
+          "transferCost": 0,
+          "netPoints": 56,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 8,
+          "points": 41,
+          "transferCost": 0,
+          "netPoints": 41,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 8,
+          "points": 19,
+          "transferCost": 4,
+          "netPoints": 15,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 8,
+          "points": 33,
+          "transferCost": 0,
+          "netPoints": 33,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 8,
+          "points": 36,
+          "transferCost": 0,
+          "netPoints": 36,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 8,
+          "points": 51,
+          "transferCost": 0,
+          "netPoints": 51,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 8,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 8,
+          "points": 57,
+          "transferCost": 0,
+          "netPoints": 57,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 8,
+          "points": 65,
+          "transferCost": 0,
+          "netPoints": 65,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 8,
+          "points": 36,
+          "transferCost": 0,
+          "netPoints": 36,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 8,
+          "points": 31,
+          "transferCost": 0,
+          "netPoints": 31,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 8,
+          "points": 38,
+          "transferCost": 0,
+          "netPoints": 38,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 8,
+          "points": 40,
+          "transferCost": 0,
+          "netPoints": 40,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 8,
+          "points": 88,
+          "transferCost": 0,
+          "netPoints": 88,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 8,
+          "points": 51,
+          "transferCost": 0,
+          "netPoints": 51,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 8,
+          "points": 55,
+          "transferCost": 0,
+          "netPoints": 55,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 8,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 8,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 8,
+          "points": 63,
+          "transferCost": 0,
+          "netPoints": 63,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 8,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 8,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 8,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 8,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 8,
+          "points": 55,
+          "transferCost": 0,
+          "netPoints": 55,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 8,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 8,
+          "points": 57,
+          "transferCost": 4,
+          "netPoints": 53,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 8,
+          "points": 42,
+          "transferCost": 0,
+          "netPoints": 42,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 8,
+          "points": 52,
+          "transferCost": 0,
+          "netPoints": 52,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 8,
+          "points": 45,
+          "transferCost": 4,
+          "netPoints": 41,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 8,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 8,
+          "points": 47,
+          "transferCost": 8,
+          "netPoints": 39,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 8,
+          "points": 30,
+          "transferCost": 0,
+          "netPoints": 30,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "9": {
+      "frozenAt": "2026-11-05T17:33:29.597Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 9,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 9,
+          "points": 64,
+          "transferCost": 0,
+          "netPoints": 64,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 9,
+          "points": 78,
+          "transferCost": 0,
+          "netPoints": 78,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 9,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 9,
+          "points": 65,
+          "transferCost": 0,
+          "netPoints": 65,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 9,
+          "points": 55,
+          "transferCost": 0,
+          "netPoints": 55,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 9,
+          "points": 72,
+          "transferCost": 0,
+          "netPoints": 72,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 9,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 9,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 9,
+          "points": 69,
+          "transferCost": 0,
+          "netPoints": 69,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 9,
+          "points": 65,
+          "transferCost": 0,
+          "netPoints": 65,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 9,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 9,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 9,
+          "points": 40,
+          "transferCost": 0,
+          "netPoints": 40,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 9,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 9,
+          "points": 72,
+          "transferCost": 0,
+          "netPoints": 72,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 9,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 9,
+          "points": 79,
+          "transferCost": 0,
+          "netPoints": 79,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 9,
+          "points": 64,
+          "transferCost": 4,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 9,
+          "points": 49,
+          "transferCost": 4,
+          "netPoints": 45,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 9,
+          "points": 44,
+          "transferCost": 0,
+          "netPoints": 44,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 9,
+          "points": 70,
+          "transferCost": 0,
+          "netPoints": 70,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 9,
+          "points": 45,
+          "transferCost": 0,
+          "netPoints": 45,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 9,
+          "points": 73,
+          "transferCost": 0,
+          "netPoints": 73,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 9,
+          "points": 53,
+          "transferCost": 0,
+          "netPoints": 53,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 9,
+          "points": 59,
+          "transferCost": 4,
+          "netPoints": 55,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 9,
+          "points": 48,
+          "transferCost": 0,
+          "netPoints": 48,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 9,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 9,
+          "points": 53,
+          "transferCost": 4,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 9,
+          "points": 38,
+          "transferCost": 0,
+          "netPoints": 38,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 9,
+          "points": 49,
+          "transferCost": 4,
+          "netPoints": 45,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 9,
+          "points": 56,
+          "transferCost": 0,
+          "netPoints": 56,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "10": {
+      "frozenAt": "2026-11-09T21:03:14.882Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 10,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 10,
+          "points": 51,
+          "transferCost": 0,
+          "netPoints": 51,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 10,
+          "points": 64,
+          "transferCost": 0,
+          "netPoints": 64,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 10,
+          "points": 65,
+          "transferCost": 0,
+          "netPoints": 65,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 10,
+          "points": 53,
+          "transferCost": 0,
+          "netPoints": 53,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 10,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 10,
+          "points": 60,
+          "transferCost": 0,
+          "netPoints": 60,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 10,
+          "points": 57,
+          "transferCost": 0,
+          "netPoints": 57,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 10,
+          "points": 75,
+          "transferCost": 0,
+          "netPoints": 75,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 10,
+          "points": 69,
+          "transferCost": 0,
+          "netPoints": 69,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 10,
+          "points": 55,
+          "transferCost": 0,
+          "netPoints": 55,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 10,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 10,
+          "points": 64,
+          "transferCost": 0,
+          "netPoints": 64,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 10,
+          "points": 67,
+          "transferCost": 0,
+          "netPoints": 67,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 10,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 10,
+          "points": 64,
+          "transferCost": 0,
+          "netPoints": 64,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 10,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 10,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 10,
+          "points": 53,
+          "transferCost": 0,
+          "netPoints": 53,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 10,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 10,
+          "points": 72,
+          "transferCost": 0,
+          "netPoints": 72,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 10,
+          "points": 56,
+          "transferCost": 0,
+          "netPoints": 56,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 10,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 10,
+          "points": 70,
+          "transferCost": 0,
+          "netPoints": 70,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 10,
+          "points": 42,
+          "transferCost": 0,
+          "netPoints": 42,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 10,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 10,
+          "points": 61,
+          "transferCost": 4,
+          "netPoints": 57,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 10,
+          "points": 54,
+          "transferCost": 0,
+          "netPoints": 54,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 10,
+          "points": 71,
+          "transferCost": 0,
+          "netPoints": 71,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 10,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 10,
+          "points": 41,
+          "transferCost": 0,
+          "netPoints": 41,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 10,
+          "points": 66,
+          "transferCost": 0,
+          "netPoints": 66,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "11": {
+      "frozenAt": "2026-11-27T18:29:52.239Z",
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 11,
+          "points": 36,
+          "transferCost": 0,
+          "netPoints": 36,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 11,
+          "points": 35,
+          "transferCost": 0,
+          "netPoints": 35,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 11,
+          "points": 42,
+          "transferCost": 0,
+          "netPoints": 42,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 11,
+          "points": 39,
+          "transferCost": 0,
+          "netPoints": 39,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 11,
+          "points": 26,
+          "transferCost": 0,
+          "netPoints": 26,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 11,
+          "points": 39,
+          "transferCost": 0,
+          "netPoints": 39,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 11,
+          "points": 28,
+          "transferCost": 0,
+          "netPoints": 28,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 11,
+          "points": 40,
+          "transferCost": 0,
+          "netPoints": 40,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 11,
+          "points": 33,
+          "transferCost": 0,
+          "netPoints": 33,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 11,
+          "points": 37,
+          "transferCost": 0,
+          "netPoints": 37,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 11,
+          "points": 33,
+          "transferCost": 0,
+          "netPoints": 33,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 11,
+          "points": 29,
+          "transferCost": 0,
+          "netPoints": 29,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 11,
+          "points": 24,
+          "transferCost": 0,
+          "netPoints": 24,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 11,
+          "points": 37,
+          "transferCost": 0,
+          "netPoints": 37,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 11,
+          "points": 42,
+          "transferCost": 4,
+          "netPoints": 38,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 11,
+          "points": 29,
+          "transferCost": 0,
+          "netPoints": 29,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 11,
+          "points": 31,
+          "transferCost": 0,
+          "netPoints": 31,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 11,
+          "points": 35,
+          "transferCost": 0,
+          "netPoints": 35,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 11,
+          "points": 34,
+          "transferCost": 0,
+          "netPoints": 34,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 11,
+          "points": 40,
+          "transferCost": 0,
+          "netPoints": 40,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 11,
+          "points": 30,
+          "transferCost": 0,
+          "netPoints": 30,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 11,
+          "points": 43,
+          "transferCost": 0,
+          "netPoints": 43,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 11,
+          "points": 34,
+          "transferCost": 0,
+          "netPoints": 34,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 11,
+          "points": 37,
+          "transferCost": 0,
+          "netPoints": 37,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 11,
+          "points": 45,
+          "transferCost": 0,
+          "netPoints": 45,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 11,
+          "points": 31,
+          "transferCost": 0,
+          "netPoints": 31,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 11,
+          "points": 41,
+          "transferCost": 0,
+          "netPoints": 41,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 11,
+          "points": 46,
+          "transferCost": 0,
+          "netPoints": 46,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 11,
+          "points": 35,
+          "transferCost": 0,
+          "netPoints": 35,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 11,
+          "points": 34,
+          "transferCost": 0,
+          "netPoints": 34,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 11,
+          "points": 38,
+          "transferCost": 8,
+          "netPoints": 30,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 11,
+          "points": 35,
+          "transferCost": 0,
+          "netPoints": 35,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    },
+    "12": {
+      "frozenAt": "2026-11-30T14:13:37.078Z",
+      "provisional": true,
+      "scores": [
+        {
+          "managerId": 1,
+          "fplId": 563186,
+          "gameweek": 12,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 2,
+          "fplId": 1188468,
+          "gameweek": 12,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 3,
+          "fplId": 144956,
+          "gameweek": 12,
+          "points": 70,
+          "transferCost": 0,
+          "netPoints": 70,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 4,
+          "fplId": 1312346,
+          "gameweek": 12,
+          "points": 61,
+          "transferCost": 0,
+          "netPoints": 61,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 5,
+          "fplId": 651337,
+          "gameweek": 12,
+          "points": 39,
+          "transferCost": 4,
+          "netPoints": 35,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 6,
+          "fplId": 4946618,
+          "gameweek": 12,
+          "points": 48,
+          "transferCost": 0,
+          "netPoints": 48,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 7,
+          "fplId": 1347929,
+          "gameweek": 12,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 8,
+          "fplId": 1126782,
+          "gameweek": 12,
+          "points": 60,
+          "transferCost": 4,
+          "netPoints": 56,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 9,
+          "fplId": 1068551,
+          "gameweek": 12,
+          "points": 49,
+          "transferCost": 0,
+          "netPoints": 49,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 10,
+          "fplId": 328296,
+          "gameweek": 12,
+          "points": 55,
+          "transferCost": 0,
+          "netPoints": 55,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 11,
+          "fplId": 66841,
+          "gameweek": 12,
+          "points": 56,
+          "transferCost": 0,
+          "netPoints": 56,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 12,
+          "fplId": 388304,
+          "gameweek": 12,
+          "points": 57,
+          "transferCost": 0,
+          "netPoints": 57,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 13,
+          "fplId": 1472950,
+          "gameweek": 12,
+          "points": 44,
+          "transferCost": 0,
+          "netPoints": 44,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 14,
+          "fplId": 142150,
+          "gameweek": 12,
+          "points": 59,
+          "transferCost": 0,
+          "netPoints": 59,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 15,
+          "fplId": 24746,
+          "gameweek": 12,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 16,
+          "fplId": 12878,
+          "gameweek": 12,
+          "points": 40,
+          "transferCost": 0,
+          "netPoints": 40,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 17,
+          "fplId": 2754371,
+          "gameweek": 12,
+          "points": 48,
+          "transferCost": 0,
+          "netPoints": 48,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 18,
+          "fplId": 2722562,
+          "gameweek": 12,
+          "points": 62,
+          "transferCost": 0,
+          "netPoints": 62,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 19,
+          "fplId": 559784,
+          "gameweek": 12,
+          "points": 42,
+          "transferCost": 0,
+          "netPoints": 42,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 20,
+          "fplId": 2634981,
+          "gameweek": 12,
+          "points": 38,
+          "transferCost": 0,
+          "netPoints": 38,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 21,
+          "fplId": 58801,
+          "gameweek": 12,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 22,
+          "fplId": 608091,
+          "gameweek": 12,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 23,
+          "fplId": 1532295,
+          "gameweek": 12,
+          "points": 58,
+          "transferCost": 0,
+          "netPoints": 58,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 24,
+          "fplId": 1267335,
+          "gameweek": 12,
+          "points": 31,
+          "transferCost": 0,
+          "netPoints": 31,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 25,
+          "fplId": 233847,
+          "gameweek": 12,
+          "points": 68,
+          "transferCost": 0,
+          "netPoints": 68,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 26,
+          "fplId": 278195,
+          "gameweek": 12,
+          "points": 44,
+          "transferCost": 0,
+          "netPoints": 44,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 27,
+          "fplId": 1987263,
+          "gameweek": 12,
+          "points": 52,
+          "transferCost": 4,
+          "netPoints": 48,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 28,
+          "fplId": 86054,
+          "gameweek": 12,
+          "points": 41,
+          "transferCost": 0,
+          "netPoints": 41,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 29,
+          "fplId": 4191804,
+          "gameweek": 12,
+          "points": 40,
+          "transferCost": 0,
+          "netPoints": 40,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 30,
+          "fplId": 505660,
+          "gameweek": 12,
+          "points": 63,
+          "transferCost": 0,
+          "netPoints": 63,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 31,
+          "fplId": 2412253,
+          "gameweek": 12,
+          "points": 50,
+          "transferCost": 0,
+          "netPoints": 50,
+          "available": true,
+          "frozen": true
+        },
+        {
+          "managerId": 32,
+          "fplId": 2737591,
+          "gameweek": 12,
+          "points": 47,
+          "transferCost": 0,
+          "netPoints": 47,
+          "available": true,
+          "frozen": true
+        }
+      ]
+    }
+  }
+}

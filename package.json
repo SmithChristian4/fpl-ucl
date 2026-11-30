@@ -9,9 +9,12 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "test": "vitest run",
+    "weekly": "tsx scripts/weekly.ts",
     "generate:fixtures": "tsx scripts/generate-group-fixtures.ts",
+    "draw:groups": "tsx scripts/draw-groups.ts",
     "draw:knockout": "tsx scripts/draw-knockout.ts",
     "freeze:scores": "tsx scripts/freeze-scores.ts",
+    "archive:tournament": "tsx scripts/archive-tournament.ts",
     "deploy": "nuxt build --preset cloudflare-module && npx wrangler deploy"
   },
   "dependencies": {

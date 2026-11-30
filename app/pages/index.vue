@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { fixtures, groupIds, knockoutTies, matchdays } from '../../data'
+import { ArrowRight, Shuffle } from '@lucide/vue'
+import { competition, fixtures, groupIds, knockoutTies, matchdays } from '../../data'
 import type { GroupId } from '../../lib/types/competition'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 
@@ -16,6 +17,9 @@ const groupMatchday = computed(() => {
   if (currentMap?.stage === 'group') return current
   return matchdays.filter((entry) => entry.stage === 'group').at(-1)?.matchday ?? 1
 })
+
+// The draw replay is front-page news until the first matchday has been played.
+const showDrawLink = computed(() => (snapshot.value?.currentMatchday ?? 1) <= 1)
 
 const groupFixtures = computed(() =>
   fixtures.filter((fixture) => fixture.matchday === groupMatchday.value && fixture.stage === 'group'),
@@ -73,14 +77,29 @@ const tabClass = 'rounded-sm border-transparent px-3 py-1.5 font-stats text-kick
 
     <DeadlineBar class="mb-4" />
 
+    <HoldersBanner class="mb-4" />
+
+    <NuxtLink
+      v-if="showDrawLink"
+      to="/draw"
+      class="mb-4 flex items-center gap-3 rounded-md border border-cyan/20 bg-navy-800/80 px-4 py-3 shadow-card transition-colors hover:border-cyan/50"
+    >
+      <Shuffle class="size-5 shrink-0 text-cyan" aria-hidden="true" />
+      <span class="min-w-0 flex-1">
+        <span class="block font-stats text-kicker tracking-kicker text-cyan uppercase">
+          Tournament {{ competition.edition }} · the groups are drawn
+        </span>
+        <span class="block text-sm text-white">Watch the group draw as it happened</span>
+      </span>
+      <ArrowRight class="size-4 shrink-0 text-silver" aria-hidden="true" />
+    </NuxtLink>
+
     <p
       v-if="snapshot && snapshot.linkedManagers < snapshot.totalManagers"
       class="mb-6 rounded-md border border-star/30 bg-star/10 px-4 py-3 font-stats text-label text-star"
     >
       {{ snapshot.linkedManagers }} of {{ snapshot.totalManagers }} managers have FPL IDs.
-      Add the real roster in <code class="text-white">data/players.ts</code>
-      and Matchday 1 pairings in <code class="text-white">data/matchday1.ts</code>,
-      then run <code class="text-white">npm run generate:fixtures</code>.
+      Add the missing IDs in <code class="text-white">data/roster.ts</code>.
     </p>
 
     <p v-if="status === 'pending'" class="mb-4 font-stats text-silver uppercase tracking-kicker">

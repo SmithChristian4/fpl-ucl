@@ -36,6 +36,7 @@ const awayWins = computed(() => props.result?.winnerId === props.fixture.awayId)
           <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-3">
             <div class="min-w-0 text-left">
               <p class="truncate font-display text-[12px] tracking-wide text-white uppercase sm:text-sm">
+                <ChampionStar :player-id="home.id" />
                 {{ home.name }}
               </p>
             </div>
@@ -46,6 +47,7 @@ const awayWins = computed(() => props.result?.winnerId === props.fixture.awayId)
             </div>
             <div class="min-w-0 text-right">
               <p class="truncate font-display text-[12px] tracking-wide text-white uppercase sm:text-sm">
+                <ChampionStar :player-id="away.id" />
                 {{ away.name }}
               </p>
             </div>

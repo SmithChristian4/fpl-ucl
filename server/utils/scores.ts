@@ -1,3 +1,4 @@
+import { competition } from '../../data/competition'
 import { committedScoresForGameweek } from '../../data/frozen-scores'
 import { players } from '../../data/players'
 import { alignArchivedScores, archiveIsComplete } from '../../lib/engine/archive'
@@ -46,8 +47,10 @@ function recalledScore(managerId: number, gameweek: number) {
   return scoreMemory.get(scoreKey(managerId, gameweek))?.data
 }
 
+// Keyed by tournament: a new tournament has a different roster, so it must not
+// pick up gameweeks the previous one froze into the shared cache.
 function frozenKey(gameweek: number) {
-  return `fpl:frozen:${gameweek}`
+  return `fpl:frozen:t${competition.edition}:${gameweek}`
 }
 
 function rememberFrozenGameweek(gameweek: number, scores: FplGameweekScore[]) {

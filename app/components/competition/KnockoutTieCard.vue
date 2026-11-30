@@ -64,6 +64,7 @@ const legs = computed(() => {
           <div class="min-w-0">
             <p class="font-display text-base tracking-wide text-white uppercase">
               {{ playerOne.name }}
+              <ChampionStar v-if="tie.playerOneId" :player-id="tie.playerOneId" />
             </p>
             <p class="font-stats text-kicker tracking-kicker text-silver uppercase">
               {{ playerOne.role ? `${playerOne.mark} · ${playerOne.role}` : `Group ${playerOne.mark}` }}
@@ -78,6 +79,7 @@ const legs = computed(() => {
           <div class="min-w-0">
             <p class="font-display text-base tracking-wide text-white uppercase">
               {{ playerTwo.name }}
+              <ChampionStar v-if="tie.playerTwoId" :player-id="tie.playerTwoId" />
             </p>
             <p class="font-stats text-kicker tracking-kicker text-silver uppercase">
               {{ playerTwo.role ? `${playerTwo.mark} · ${playerTwo.role}` : `Group ${playerTwo.mark}` }}

@@ -1,50 +1,23 @@
 import type { GroupId, TournamentFixture } from '../lib/types/competition'
-import { players } from './players'
+import { groupIds } from './competition'
+import draw from './draw.json'
+import { groupMatchdays } from './matchdays'
 
 /**
- * Drawn Matchday 1 fixtures. Do not regenerate.
- * Replace pairings with the real draw; keep ids stable where possible.
+ * Matchday 1 as drawn (data/draw.json). Do not regenerate: the rest of the group
+ * schedule in data/fixtures.ts is built around these pairings.
  */
-function playerId(name: string) {
-  const player = players.find((entry) => entry.name === name)
-  if (!player) {
-    throw new Error(`Unknown competition player: ${name}`)
-  }
-  return player.id
-}
+const pairings = draw.matchday1 as Record<GroupId, Array<[number, number]>>
+const first = groupMatchdays[0]
 
-function match(
-  group: GroupId,
-  pair: 1 | 2,
-  home: string,
-  away: string,
-): TournamentFixture {
-  return {
-    id: `${group}-MD1-${pair}`,
-    stage: 'group',
+export const matchday1Fixtures: TournamentFixture[] = groupIds.flatMap((group) =>
+  (pairings[group] ?? []).map(([homeId, awayId], index) => ({
+    id: `${group}-MD1-${index + 1}`,
+    stage: 'group' as const,
     group,
-    matchday: 1,
-    fplGameweek: 1,
-    homeId: playerId(home),
-    awayId: playerId(away),
-  }
-}
-
-export const matchday1Fixtures: TournamentFixture[] = [
-  match('A', 1, 'Tom Shinton', "Marcus O'Byrne"),
-  match('A', 2, 'Samuel Adejokun', 'Steve Joslin'),
-  match('B', 1, 'Ryan Kelman', 'Aaron Leaver'),
-  match('B', 2, 'Seun Solaja', 'Sam Hilton-Banks'),
-  match('C', 1, 'Adrian Johnson', 'Gbenga Sonuga'),
-  match('C', 2, 'Simon Thomas', 'Matt Syrett'),
-  match('D', 1, 'Samuel Jobbins', 'Jack Wellon'),
-  match('D', 2, 'Danny Windsor', 'Christian Smith-Rose'),
-  match('E', 1, 'Leon Johnson', 'Ryan Upward'),
-  match('E', 2, 'Lee Devonshire', 'Leon Antoine'),
-  match('F', 1, 'Preston Edwards', 'Rak Chauda'),
-  match('F', 2, 'Sammy Bounaouara', 'Dan Huxley'),
-  match('G', 1, 'Cameron Butt', 'Josh Williams'),
-  match('G', 2, 'Richard Carr', 'Sam Woodcock'),
-  match('H', 1, 'Justin Maynard', 'Luke Mcmanus'),
-  match('H', 2, 'Lee Hicks', 'Gbenga Ladega'),
-]
+    matchday: first.matchday,
+    fplGameweek: first.fplGameweek,
+    homeId,
+    awayId,
+  })),
+)

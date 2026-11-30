@@ -18,7 +18,8 @@ const STANDINGS_TTL_SECONDS = 60 * 10
 const CONFIRMED_TTL_SECONDS = 60 * 60 * 12
 const FILL_TTL_SECONDS = 60
 const PICKS_CACHE_VERSION = 'v6'
-const LEAGUE_CACHE_VERSION = 'v4'
+// The cached table records which rows are tournament managers, so it is keyed by tournament.
+const LEAGUE_CACHE_VERSION = `v4:t${competition.edition}`
 
 let leagueMemory: Timed<ClassicLeagueTable> | null = null
 let leagueInflight: Promise<ClassicLeagueTable> | null = null

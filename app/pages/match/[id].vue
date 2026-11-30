@@ -89,6 +89,12 @@ useSeoMeta({
       :summary="differentials"
     />
 
+    <PreviousMeetings
+      class="mb-6"
+      :home-id="home.id"
+      :away-id="away.id"
+    />
+
     <div class="grid gap-6 lg:grid-cols-2">
       <TeamPitchPanel
         :squad="homeSquad"

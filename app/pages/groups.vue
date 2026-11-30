@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { Shuffle } from '@lucide/vue'
 import { groupIds } from '../../data'
 
 const { snapshot } = useCompetition()
@@ -16,7 +17,14 @@ useSeoMeta({
 <template>
   <div>
     <SectionHeading kicker="Group stage" title="Groups" />
-    <div class="mb-6 flex justify-end">
+    <div class="mb-6 flex items-center justify-between gap-3">
+      <NuxtLink
+        to="/draw"
+        class="inline-flex items-center gap-1.5 font-stats text-kicker tracking-kicker text-cyan uppercase hover:text-white"
+      >
+        <Shuffle class="size-3.5" aria-hidden="true" />
+        Watch the draw
+      </NuxtLink>
       <ShareImageButton
         :href="`/api/og/groups?md=${md}&size=square`"
         :filename="`groups-md${md}.png`"

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { BookOpen, CalendarDays, GitFork, LayoutDashboard, Table2, Trophy } from '@lucide/vue'
+import { BookOpen, CalendarDays, GitFork, History, LayoutDashboard, Table2, Trophy } from '@lucide/vue'
 
 const route = useRoute()
 
@@ -9,6 +9,7 @@ const links = [
   { to: '/league', label: 'League', icon: Trophy },
   { to: '/fixtures', label: 'Fixtures', icon: CalendarDays },
   { to: '/knockout', label: 'Knockout', icon: GitFork },
+  { to: '/archive', label: 'Archive', icon: History },
   { to: '/rules', label: 'Rules', icon: BookOpen },
 ]
 
@@ -22,8 +23,9 @@ function isActive(path: string) {
     class="fixed inset-x-0 bottom-0 z-20 border-t border-cyan/20 bg-navy-950/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:static md:border-t-0 md:border-b md:pb-0"
     aria-label="Competition"
   >
+    <!-- On phones each item is as wide as its label, so seven fit where equal columns would truncate. -->
     <ul class="mx-auto flex max-w-page items-stretch justify-around px-1 md:justify-start md:gap-1 md:px-6">
-      <li v-for="link in links" :key="link.to" class="min-w-0 flex-1 md:flex-none">
+      <li v-for="link in links" :key="link.to" class="min-w-0 md:flex-none">
         <NuxtLink
           :to="link.to"
           :class="[

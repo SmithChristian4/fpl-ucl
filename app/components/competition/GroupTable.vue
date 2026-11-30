@@ -65,6 +65,7 @@ function signed(value: number) {
             >
               {{ getPlayer(row.playerId).name }}
             </NuxtLink>
+            <ChampionStar :player-id="row.playerId" class="ml-1" />
           </TableCell>
           <TableCell class="text-right text-white">{{ row.played }}</TableCell>
           <TableCell class="hidden text-right text-white sm:table-cell">{{ row.won }}</TableCell>

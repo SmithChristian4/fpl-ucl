@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { ArrowLeft } from '@lucide/vue'
+import { ArrowLeft, Star } from '@lucide/vue'
 import { fixtures } from '../../../data'
+import { titlesFor } from '../../../data/honours'
 import { playerById } from '../../../data/players'
 import { upcomingFixtureFor } from '../../../lib/engine/upcoming'
 
@@ -32,6 +33,7 @@ function setGameweek(next: number) {
   return navigateTo({ path: route.path, query })
 }
 
+const titles = titlesFor(player.id)
 const { squad, loading } = useSquad(player.id, gameweek)
 const qualification = computed(() => {
   const group = snapshot.value?.scenarios?.[player.group]
@@ -67,6 +69,17 @@ useHead({
       :kicker="`Group ${player.group} · GW ${gameweek}`"
       :title="player.name"
     />
+
+    <p
+      v-for="title in titles"
+      :key="title.slug"
+      class="-mt-2 mb-6 flex items-center gap-2 font-stats text-label tracking-kicker text-star uppercase"
+    >
+      <Star class="size-4 fill-current" aria-hidden="true" />
+      <NuxtLink :to="`/archive/${title.slug}`" class="hover:text-white">
+        {{ title.title }} {{ title.shared ? 'co-champion' : 'champion' }}
+      </NuxtLink>
+    </p>
 
     <GameweekPicker
       :gameweek="gameweek"

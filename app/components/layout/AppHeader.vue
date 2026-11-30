@@ -64,7 +64,7 @@ onUnmounted(() => {
         <StarballMark size="sm" />
         <div class="min-w-0">
           <p class="font-stats text-kicker tracking-kicker text-cyan uppercase">
-            {{ competition.season }}
+            {{ competition.season }} · Tournament {{ competition.edition }}
           </p>
           <h1 class="font-display text-lg tracking-display text-white uppercase sm:text-xl">
             {{ competition.name }}

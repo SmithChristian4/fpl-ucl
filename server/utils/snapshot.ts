@@ -130,7 +130,9 @@ export async function buildCompetitionSnapshot() {
     ]),
   ) as Record<GroupId, GroupScenarios>
 
-  const currentMap = matchdays.find((entry) => entry.fplGameweek === currentGameweek) ?? matchdays[0]
+  // Before Matchday 1 the tournament sits on its first matchday; after the final, on its last.
+  const currentMap = matchdays.find((entry) => entry.fplGameweek === currentGameweek)
+    ?? (currentGameweek > matchdays[matchdays.length - 1].fplGameweek ? matchdays[matchdays.length - 1] : matchdays[0])
   const liveFrozen = [...new Set(scores.filter((score) => score.frozen).map((score) => score.gameweek))]
 
   return {
@@ -152,7 +154,8 @@ export async function buildCompetitionSnapshot() {
 
 export type CompetitionSnapshot = Awaited<ReturnType<typeof buildCompetitionSnapshot>>
 
-const SNAPSHOT_KEY = 'competition:snapshot:v9'
+// Includes the tournament so a new one never serves the previous tournament's snapshot.
+const SNAPSHOT_KEY = `competition:snapshot:v10:t${competition.edition}`
 
 let snapshotMemory: Timed<CompetitionSnapshot> | null = null
 let snapshotInflight: Promise<CompetitionSnapshot> | null = null
