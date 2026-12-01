@@ -7,9 +7,7 @@
   "archivedAt": "2026-11-30T14:14:12.141Z",
   "firstGameweek": 1,
   "lastGameweek": 12,
-  "provisionalGameweeks": [
-    12
-  ],
+  "provisionalGameweeks": [],
   "outcome": {
     "type": "shared",
     "championIds": [
@@ -2069,7 +2067,7 @@
       "awayScore": 59,
       "winnerId": 2,
       "draw": false,
-      "status": "provisional"
+      "status": "final"
     },
     {
       "id": "SF-2-L1",
@@ -2097,7 +2095,7 @@
       "awayScore": 31,
       "winnerId": 17,
       "draw": false,
-      "status": "provisional"
+      "status": "final"
     },
     {
       "id": "F-1-L1",
@@ -2769,7 +2767,7 @@
       "playerTwoAggregate": 93,
       "winnerId": 2,
       "decidedByTiebreak": false,
-      "status": "provisional",
+      "status": "final",
       "fixtureIds": [
         "SF-1-L1",
         "SF-1-L2"
@@ -2784,7 +2782,7 @@
       "playerTwoAggregate": 79,
       "winnerId": 17,
       "decidedByTiebreak": false,
-      "status": "provisional",
+      "status": "final",
       "fixtureIds": [
         "SF-2-L1",
         "SF-2-L2"
