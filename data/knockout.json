@@ -1,4 +1,214 @@
 {
-  "fixtures": [],
-  "ties": []
+  "fixtures": [
+    {
+      "id": "R16-1-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 19,
+      "homeId": 37,
+      "awayId": 17,
+      "leg": 1
+    },
+    {
+      "id": "R16-1-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 20,
+      "homeId": 17,
+      "awayId": 37,
+      "leg": 2
+    },
+    {
+      "id": "R16-2-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 19,
+      "homeId": 36,
+      "awayId": 9,
+      "leg": 1
+    },
+    {
+      "id": "R16-2-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 20,
+      "homeId": 9,
+      "awayId": 36,
+      "leg": 2
+    },
+    {
+      "id": "R16-3-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 19,
+      "homeId": 20,
+      "awayId": 27,
+      "leg": 1
+    },
+    {
+      "id": "R16-3-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 20,
+      "homeId": 27,
+      "awayId": 20,
+      "leg": 2
+    },
+    {
+      "id": "R16-4-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 19,
+      "homeId": 35,
+      "awayId": 3,
+      "leg": 1
+    },
+    {
+      "id": "R16-4-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 20,
+      "homeId": 3,
+      "awayId": 35,
+      "leg": 2
+    },
+    {
+      "id": "R16-5-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 19,
+      "homeId": 2,
+      "awayId": 26,
+      "leg": 1
+    },
+    {
+      "id": "R16-5-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 20,
+      "homeId": 26,
+      "awayId": 2,
+      "leg": 2
+    },
+    {
+      "id": "R16-6-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 19,
+      "homeId": 29,
+      "awayId": 34,
+      "leg": 1
+    },
+    {
+      "id": "R16-6-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 20,
+      "homeId": 34,
+      "awayId": 29,
+      "leg": 2
+    },
+    {
+      "id": "R16-7-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 19,
+      "homeId": 31,
+      "awayId": 24,
+      "leg": 1
+    },
+    {
+      "id": "R16-7-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 20,
+      "homeId": 24,
+      "awayId": 31,
+      "leg": 2
+    },
+    {
+      "id": "R16-8-L1",
+      "stage": "round-of-16",
+      "matchday": 7,
+      "fplGameweek": 19,
+      "homeId": 32,
+      "awayId": 28,
+      "leg": 1
+    },
+    {
+      "id": "R16-8-L2",
+      "stage": "round-of-16",
+      "matchday": 8,
+      "fplGameweek": 20,
+      "homeId": 28,
+      "awayId": 32,
+      "leg": 2
+    }
+  ],
+  "ties": [
+    {
+      "id": "R16-1",
+      "stage": "round-of-16",
+      "playerOneId": 17,
+      "playerTwoId": 37,
+      "firstLegFixtureId": "R16-1-L1",
+      "secondLegFixtureId": "R16-1-L2"
+    },
+    {
+      "id": "R16-2",
+      "stage": "round-of-16",
+      "playerOneId": 9,
+      "playerTwoId": 36,
+      "firstLegFixtureId": "R16-2-L1",
+      "secondLegFixtureId": "R16-2-L2"
+    },
+    {
+      "id": "R16-3",
+      "stage": "round-of-16",
+      "playerOneId": 27,
+      "playerTwoId": 20,
+      "firstLegFixtureId": "R16-3-L1",
+      "secondLegFixtureId": "R16-3-L2"
+    },
+    {
+      "id": "R16-4",
+      "stage": "round-of-16",
+      "playerOneId": 3,
+      "playerTwoId": 35,
+      "firstLegFixtureId": "R16-4-L1",
+      "secondLegFixtureId": "R16-4-L2"
+    },
+    {
+      "id": "R16-5",
+      "stage": "round-of-16",
+      "playerOneId": 26,
+      "playerTwoId": 2,
+      "firstLegFixtureId": "R16-5-L1",
+      "secondLegFixtureId": "R16-5-L2"
+    },
+    {
+      "id": "R16-6",
+      "stage": "round-of-16",
+      "playerOneId": 34,
+      "playerTwoId": 29,
+      "firstLegFixtureId": "R16-6-L1",
+      "secondLegFixtureId": "R16-6-L2"
+    },
+    {
+      "id": "R16-7",
+      "stage": "round-of-16",
+      "playerOneId": 24,
+      "playerTwoId": 31,
+      "firstLegFixtureId": "R16-7-L1",
+      "secondLegFixtureId": "R16-7-L2"
+    },
+    {
+      "id": "R16-8",
+      "stage": "round-of-16",
+      "playerOneId": 28,
+      "playerTwoId": 32,
+      "firstLegFixtureId": "R16-8-L1",
+      "secondLegFixtureId": "R16-8-L2"
+    }
+  ]
 }
